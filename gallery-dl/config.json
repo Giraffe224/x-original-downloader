@@ -1,0 +1,30 @@
+{
+  "extractor": {
+    "base-directory": "downloads",
+    "twitter": {
+      "cookies": "gallery-dl/cookies.txt",
+      "directory": ["{user[name]}", "{tweet_id}"],
+      "filename": "{num}.{extension}",
+      "size": "orig",
+      "videos": true,
+      "retweets": true,
+      "replies": true,
+      "quoted": true,
+      "cards": false,
+      "postprocessors": [
+        {
+          "name": "exec",
+          "command": ["python", "tools/best-rendition.py", "{_path}", "{filename}"],
+          "output": true
+        }
+      ]
+    }
+  },
+  "downloader": {
+    "retries": 3,
+    "timeout": 30.0
+  },
+  "output": {
+    "mode": "auto"
+  }
+}

@@ -1,0 +1,17 @@
+# Python 虚拟环境 / 缓存
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# 下载产物
+downloads/
+
+# 凭证与下载历史 —— 绝对不要提交
+cookies.txt
+**/cookies.txt
+gallery-dl/cache.sqlite3
+
+# 只在本机留存、不发布的东西
+userscripts/_local/
+*.log
